@@ -24,7 +24,7 @@ class Chunk:
     end_char: int
 
 
-dfef load_documents(directory: str) -> dict[str, str]:
+def load_documents(directory: str) -> dict[str, str]:
     """Load all .txt/.md files in a directory into {doc_id: full_text}."""
     docs = {}
     for path in Path(directory).glob("**/*"):
